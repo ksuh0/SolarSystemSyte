@@ -1,0 +1,146 @@
+<html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<title>Saules sistēma</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="home" class="page active">
+<h1 class="glow">Saules sistēma</h1>
+<p>Izvēlies planētu,lai uzzinātu vairāk</p>
+<button onclick="showPage('planets')">Sākt</button>
+</div>
+
+<div id="planets" class="page">
+<h1>Planētas</h1>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg" onclick="showPage('mercury')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg" onclick="showPage('venus')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" onclick="showPage('earth')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" onclick="showPage('mars')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" onclick="showPage('jupiter')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" onclick="showPage('saturn')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg" onclick="showPage('uranus')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg" onclick="showPage('neptune')">
+
+<br>
+<button onclick="showPage('home')">Atpakaļ</button>
+</div>
+
+<div id="mercury" class="page">
+<h1>Merkurs</h1>
+<p>
+Merkurs ir vistuvākā planēta Saulei un arī mazākā planēta Saules sistēmā. Tā kustas ļoti ātri pa savu orbītu, tāpēc viens gads uz Merkura ilgst tikai aptuveni 88 Zemes dienas. Tomēr viena diena uz Merkura ir ļoti gara, jo planēta griežas ļoti lēni ap savu asi.
+
+Merkuram gandrīz nav atmosfēras, tāpēc tas nespēj saglabāt siltumu. Dienā temperatūra var sasniegt vairāk nekā 400°C, bet naktī tā var nokrist līdz -180°C. Tas padara Merkuru par vienu no ekstremālākajām vietām Saules sistēmā.
+
+Planētas virsma ir klāta ar milzīgu skaitu krāteru, kas radušies meteorītu triecienu rezultātā. Tā izskatās līdzīga Mēnesim. Uz Merkura nav ne ūdens, ne dzīvības, un tas ir pilnīgi nepiemērots dzīvošanai.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="venus" class="page">
+<h1>Venera</h1>
+<p>
+
+Venera ir otra planēta no Saules un viena no karstākajām planētām Saules sistēmā. Lai gan tā nav vistuvākā Saulei, tās virsma ir vēl karstāka nekā uz Merkura.
+
+Veneras atmosfēra ir ļoti bieza un sastāv galvenokārt no oglekļa dioksīda. Tā rada spēcīgu siltumnīcas efektu, kas aiztur Saules siltumu. Temperatūra uz Veneras virsmas ir apmēram 460°C.
+
+Planētas atmosfērā ir arī biezas mākoņu kārtas, kas sastāv no sērskābes. Spiediens uz Veneras virsmas ir daudz lielāks nekā uz Zemes. Tas nozīmē, ka cilvēkam tur nebūtu iespējams izdzīvot.
+
+Venera griežas pretējā virzienā nekā lielākā daļa planētu, un tās diena ir ilgāka nekā gads.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="earth" class="page">
+<h1>Zeme</h1>
+<p>
+Zeme ir trešā planēta no Saules un vienīgā zināmā planēta, kur pastāv dzīvība. Uz Zemes ir viss nepieciešamais dzīvei — ūdens, gaiss un piemērota temperatūra.
+
+Aptuveni 71% Zemes virsmas klāj ūdens, kas atrodas okeānos, jūrās, upēs un ezeros. Zemei ir atmosfēra, kas satur skābekli, kas ir nepieciešams elpošanai.
+
+Zeme griežas ap savu asi, radot dienu un nakti. Tā arī riņķo ap Sauli, radot gadalaikus. Zemei ir viens dabiskais pavadonis — Mēness, kas ietekmē paisumus un bēgumus.
+
+Uz Zemes dzīvo miljoniem dažādu dzīvo organismu — augi, dzīvnieki un cilvēki. Tā ir ļoti daudzveidīga un dzīvības pilna planēta.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="mars" class="page">
+<h1>Marss</h1>
+<p>
+Marss ir ceturtā planēta no Saules un tiek saukts par "sarkano planētu", jo tā virsma satur dzelzs oksīdu, kas piešķir tai sarkanīgu krāsu.
+
+Uz Marsa ir augsti kalni, dziļi kanjoni un plaši līdzenumi. Lielākais kalns Saules sistēmā — Olympus Mons — atrodas uz Marsa.
+
+Zinātnieki uzskata, ka agrāk uz Marsa varēja būt ūdens un varbūt pat dzīvība. Tāpēc Marsu ļoti intensīvi pēta kosmosa misijas.
+
+Marsa atmosfēra ir ļoti plāna, un tā galvenokārt sastāv no oglekļa dioksīda. Temperatūra ir auksta, un uz planētas ir bieži putekļu vētras.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="jupiter" class="page">
+<h1>Jupiters</h1>
+<p>
+Jupiters ir lielākā planēta Saules sistēmā. Tā ir gāzes milzis, kas sastāv galvenokārt no ūdeņraža un hēlija.
+
+Uz Jupitera ir milzīga vētra, ko sauc par Lielo Sarkano plankumu. Tā ir tik liela, ka varētu aprīt vairākas Zemes.
+
+Jupiteram ir vairāk nekā 90 pavadoņu, tostarp četri lielākie — Io, Eiropa, Ganimēds un Kalisto.
+
+Šī planēta ir ļoti masīva un ietekmē citas planētas ar savu gravitāciju.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="saturn" class="page">
+<h1>Saturns</h1>
+<p>
+Saturns ir otra lielākā planēta Saules sistēmā un ir pazīstama ar saviem skaistajiem gredzeniem.
+
+Šie gredzeni sastāv no ledus, putekļiem un akmeņiem. Tie ir ļoti plaši, bet plāni.
+
+Saturns ir gāzes milzis, un tā sastāvs ir līdzīgs Jupiteram. Tam ir arī daudz pavadoņu.
+
+Planētas blīvums ir tik mazs, ka tā varētu pat “peldēt” ūdenī, ja būtu pietiekami liels okeāns.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="uranus" class="page">
+<h1>Urāns</h1>
+<p>
+Urāns ir septītā planēta no Saules un ir ledus gigants.
+
+Tā ir unikāla, jo griežas uz sāniem, it kā “ripojot” pa orbītu. Tas ir ļoti neparasti salīdzinājumā ar citām planētām.
+
+Urāna atmosfērā ir metāns, kas piešķir tai zilgani zaļu krāsu.
+
+Planēta ir ļoti auksta, un tās temperatūra var sasniegt -224°C.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<div id="neptune" class="page">
+<h1>Neptūns</h1>
+<p>
+Neptūns ir vistālākā planēta no Saules. Tā ir ledus gigants un izskatās tumši zila.
+
+Uz Neptūna ir ļoti spēcīgi vēji — vieni no ātrākajiem Saules sistēmā.
+
+Temperatūra uz planētas ir ļoti zema, un tur ir ļoti skarbi apstākļi.
+
+Neptūnam ir vairāki pavadoņi, tostarp Tritons, kas ir ļoti interesants objekts zinātniekiem.
+</p>
+<button onclick="showPage('planets')">Atpakaļ</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
